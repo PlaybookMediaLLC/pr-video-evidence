@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modernize macOS Settings into Full-Workspace Studio Layout · PR #21 Video Evidence</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 28px 24px 64px;
+      background: #0b0e14; color: #f1f5f9;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+    }
+    .wrap { max-width: 1180px; margin: 0 auto; }
+    header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 12px; margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px solid #1e293b;
+    }
+    h1 { margin: 0; font-size: 22px; letter-spacing: -0.02em; }
+    .meta { color: #94a3b8; font-size: 13.5px; margin-top: 4px; }
+    .actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 8px 14px; border-radius: 8px; font-size: 13.5px; font-weight: 600;
+      text-decoration: none; color: #f8fafc; background: #1e293b; border: 1px solid #334155;
+    }
+    .btn:hover { background: #293548; }
+    .btn.primary { background: #2d4ed8; border-color: #60a5fa; }
+    .btn.primary:hover { background: #1d4ed8; }
+    .player-card {
+      background: #05070b; border: 1px solid #233046; border-radius: 14px;
+      overflow: hidden; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    }
+    video { width: 100%; display: block; max-height: 76vh; background: #000; }
+    .chapters {
+      margin-top: 22px; background: #121826; border: 1px solid #233046;
+      border-radius: 14px; padding: 18px 20px;
+    }
+    .chapters h2 { margin: 0 0 12px; font-size: 15px; color: #cbd5e1; }
+    .chapters ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+    .chap {
+      width: 100%; display: flex; align-items: center; gap: 12px; text-align: left;
+      padding: 10px 12px; border-radius: 9px; border: 1px solid #1f2b3e;
+      background: #0f1522; color: #e2e8f0; cursor: pointer; font-size: 13.5px;
+    }
+    .chap:hover { background: #172033; border-color: #3b82f6; }
+    .chap code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: #60a5fa; font-weight: 700; flex: none;
+    }
+    .chap-text { flex: 1; }
+    .badge {
+      font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+      border: 1px solid currentColor; flex: none;
+    }
+    .ok { color: #22c55e; } .err { color: #ef4444; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Modernize macOS Settings into Full-Workspace Studio Layout</h1>
+        <div class="meta">PlaybookMediaLLC/textream · PR #21 · Commit <code>458bc9cd</code></div>
+      </div>
+      <div class="actions">
+        <a class="btn" href="https://github.com/PlaybookMediaLLC/textream/pull/21">Back to PR #21</a>
+        <a class="btn primary" href="./evidence.mp4" download>Download MP4</a>
+      </div>
+    </header>
+    <div class="player-card">
+      <video id="pr-video" controls playsinline preload="metadata" poster="./preview.webp">
+        <source src="./evidence.mp4" type="video/mp4">
+      <track kind="captions" src="./captions.vtt" srclang="en" label="English" default>
+        Your browser does not support HTML5 video. <a href="./evidence.mp4">Download MP4</a>.
+      </video>
+    </div>
+    <section class="chapters"><h2>Demonstrated Acceptance Criteria (click timestamp to jump)</h2><ul><li><button class="chap" onclick="seekTo(1)"><code>00:01</code> <span class="chap-text">AC-1: Full-workspace two-pane macOS Settings replaces the legacy 600x520 modal sheet in both Light and Dark mode</span> <span class="badge ok">PASSED</span></button></li><li><button class="chap" onclick="seekTo(25)"><code>00:25</code> <span class="chap-text">AC-2: Appearance settings provide visual System/Light/Dark thumbnails, typography cards, and WCAG-contrast color swatches with hex badges</span> <span class="badge ok">PASSED</span></button></li><li><button class="chap" onclick="seekTo(45)"><code>00:45</code> <span class="chap-text">AC-3: Pure SwiftUI Button + popover controls fix the macOS 26 NSPopUpButton 100px AppIcon and flattened dropdown bugs</span> <span class="badge ok">PASSED</span></button></li><li><button class="chap" onclick="seekTo(67)"><code>01:07</code> <span class="chap-text">AC-4: All 12 categorized settings pages cover Guidance, OBS Studio draft port validation, LAN Remote QR, and Danger Zone factory reset</span> <span class="badge ok">PASSED</span></button></li><li><button class="chap" onclick="seekTo(90)"><code>01:30</code> <span class="chap-text">AC-5: Automated unit tests (44/44 macOS CI + 23/23 Python local) and all 4 independent engineering reviews pass for exact HEAD commit 458bc9cd</span> <span class="badge ok">PASSED</span></button></li><li><button class="chap" onclick="seekTo(115)"><code>01:55</code> <span class="chap-text">AC-6: Error-state edge case — nonexistent verification route returns HTTP 404 deterministically</span> <span class="badge ok">PASSED</span></button></li></ul></section>
+  </div>
+  <script>
+    function seekTo(sec) {
+      const v = document.getElementById('pr-video');
+      if (!v) return;
+      v.currentTime = sec;
+      v.play().catch(() => {});
+    }
+  </script>
+</body>
+</html>
