@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:10.865
+Previously, direct macOS builds of Dante for Creators had no in-app
+auto-updater and shared one Xcode target with the Mac App Store.
+
+00:00:10.865 --> 00:00:21.030
+This live Cloudflare Workers preview is built from our branch adding
+Ed25519-signed Sparkle 2 background updates while isolating Mac App
+
+00:00:21.030 --> 00:00:24.019
+Store builds into a Sparkle-free target.
+
+00:00:27.000 --> 00:00:35.978
+Opening the Privacy Policy confirms our update disclosure is live.
+In CI, the release workflow now injects the next semantic version
+
+00:00:35.978 --> 00:00:44.957
+and build number before archiving, signs Sparkle helpers inside-out
+for notarization, and verifies zero Sparkle artifacts in the App
+
+00:00:44.957 --> 00:00:45.773
+Store build.
+
+00:00:48.000 --> 00:00:57.512
+Scrolling to Section 5 highlights the zero-telemetry feed at
+creators.usedante.app/appcast.xml with system profiling disabled. In
+
+00:00:57.512 --> 00:01:07.318
+the Mac app, background updates defer during active teleprompter
+takes, speech model downloads, or unsaved script edits, with toggles
+
+00:01:07.318 --> 00:01:08.203
+in Settings.
+
+00:01:08.800 --> 00:01:21.245
+Requesting /appcast.xml verifies the fail-closed error path. Because
+release 1.8.0 has no signed appcast yet, the Worker returns HTTP 503
+
+00:01:21.245 --> 00:01:31.691
+instead of invalid XML, while our automated suites verify Ed25519
+signatures, host allowlisting, and signing order.
+
+00:01:32.200 --> 00:01:43.780
+Finally, an unknown route returns HTTP 404 cleanly. All 47 Python
+tests and 15 web Vitest tests pass locally, while macOS and iOS
+
+00:01:43.780 --> 00:01:48.627
+Xcode test suites run on GitHub Actions macOS runners.
