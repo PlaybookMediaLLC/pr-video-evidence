@@ -1,0 +1,29 @@
+WEBVTT
+
+00:00:01.411 --> 00:00:09.694
+With the new design tokens in place, the site now adapts cleanly to
+dark mode under the System preference, and the header provides an
+
+00:00:09.694 --> 00:00:12.995
+accessible System, Light, and Dark radiogroup toggle.
+
+00:00:13.569 --> 00:00:20.957
+Clicking Light overrides the system preference immediately,
+switching the entire editorial layout and controls to light mode
+
+00:00:20.957 --> 00:00:23.638
+while saving the preference to local storage.
+
+00:00:24.341 --> 00:00:33.126
+Clicking Dark locks in dark mode. A pre-paint script in the document
+head restores the saved preference before first paint so reloading
+
+00:00:33.126 --> 00:00:35.989
+or navigating never flashes the wrong theme.
+
+00:00:37.299 --> 00:00:46.462
+Navigating to the Creator Guide confirms the dark preference
+persists cleanly across pages with zero console or hydration errors.
+
+00:00:46.462 --> 00:00:50.440
+All thirty-two Vitest tests and fifty Python tests pass.
