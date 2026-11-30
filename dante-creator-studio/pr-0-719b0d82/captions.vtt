@@ -1,0 +1,36 @@
+WEBVTT
+
+00:00:01.989 --> 00:00:10.540
+Clicking Download for Mac opens the updated download dialog. The
+direct disk-image link no longer opens an empty blank tab, the
+
+00:00:10.540 --> 00:00:19.293
+GitHub release notes button now uses an external link icon instead
+of an Apple icon, and the background page shell is marked inert
+
+00:00:19.293 --> 00:00:20.976
+while the dialog is open.
+
+00:00:21.532 --> 00:00:29.548
+Closing the dialog removes the inert attribute and restores focus
+cleanly to the Download button that opened it, because the trigger
+
+00:00:29.548 --> 00:00:33.799
+element is captured synchronously before the background becomes
+inert.
+
+00:00:35.113 --> 00:00:44.631
+In-app links in DanteAppLinks dot swift and the App Store review
+notes previously pointed to dead GitHub Pages URLs. They now point
+
+00:00:44.631 --> 00:00:52.841
+here to creators dot usedante dot app slash privacy, and the legacy
+HTML files in docs now redirect here as well.
+
+00:00:54.029 --> 00:01:02.499
+Support links now resolve cleanly to slash support as well, while
+the silent marketing video files in docs remain untouched. All
+
+00:01:02.499 --> 00:01:08.322
+twenty-nine Vitest tests, TypeScript checks, and fifty Python tests
+pass on this commit.
