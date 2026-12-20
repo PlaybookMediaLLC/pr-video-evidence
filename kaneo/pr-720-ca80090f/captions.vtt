@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:12.508 --> 00:00:18.221
+We're verifying PR seven twenty, which syncs upstream main into staging and
+
+00:00:18.221 --> 00:00:23.858
+resolves all six merge conflicts. First, we'll sign into a fresh workspace
+
+00:00:23.858 --> 00:00:28.428
+on our isolated Postgres stack and open a new project board.
+
+00:00:28.887 --> 00:00:33.908
+Now let's test the new status picker inside Create Task. We'll open the
+
+00:00:33.908 --> 00:00:39.141
+modal, zoom into the status popover to verify our menu variant styling has
+
+00:00:39.141 --> 00:00:44.303
+crisp edges with no extra panel padding, pick In Progress, and create the
+
+00:00:44.303 --> 00:00:44.657
+task.
+
+00:00:45.118 --> 00:00:50.110
+Finally, we'll reload the board to confirm the task stays in In Progress,
+
+00:00:50.110 --> 00:00:54.760
+and exercise our canonical custom-field validation against Postgres:
+
+00:00:54.760 --> 00:00:59.615
+accepting February twenty-ninth twenty twenty-four, while rejecting the
+
+00:00:59.615 --> 00:01:04.743
+impossible twenty twenty-six leap date and Infinity with HTTP four hundred.
