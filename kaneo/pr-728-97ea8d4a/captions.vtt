@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.407 --> 00:00:05.552
+Here is the new Albus Developer Center running against the live local API
+
+00:00:05.552 --> 00:00:10.838
+and PostgreSQL. It unifies workspace, product, and environment context with
+
+00:00:10.838 --> 00:00:13.727
+quickstart paths and installation status.
+
+00:00:14.184 --> 00:00:19.016
+Switching to the Environments tab shows isolated development, staging,
+
+00:00:19.016 --> 00:00:24.194
+preview, and production configuration with explicit delivery safeguards and
+
+00:00:24.194 --> 00:00:26.334
+allowlisted promotion previews.
+
+00:00:26.803 --> 00:00:32.192
+On the Share page, teams can launch immediately with no code using the live
+
+00:00:32.192 --> 00:00:37.078
+hosted portal, language selector, destination cards, and QR sharing.
+
+00:00:37.537 --> 00:00:43.289
+Next, the synthetic API Playground runs real OpenAPI operations against
+
+00:00:43.289 --> 00:00:49.446
+isolated sandbox boards and a controlled webhook sink, keeping live customer
+
+00:00:49.446 --> 00:00:50.662
+data untouched.
+
+00:00:51.119 --> 00:00:55.836
+Finally, the guided feedback-to-release walkthrough demonstrates the full
+
+00:00:55.836 --> 00:01:00.747
+customer-to-operator loop in isolation: submitting feedback, linking a task,
+
+00:01:00.747 --> 00:01:05.594
+drafting a private release, and approving it with zero live customer sends.
