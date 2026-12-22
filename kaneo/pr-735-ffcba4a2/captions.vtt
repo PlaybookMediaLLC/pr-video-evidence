@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:00.399 --> 00:00:05.533
+Amber is signed into Field Notes. The journal offers feedback and release
+
+00:00:05.533 --> 00:00:07.994
+notes alongside its support widget.
+
+00:00:08.451 --> 00:00:13.615
+Amber opens Feedback first. Her trail map request is on the product board,
+
+00:00:13.615 --> 00:00:16.546
+and the widget stays on the tab she chose.
+
+00:00:17.006 --> 00:00:22.274
+In Messages, Amber can see a private support reply. The reference ending in
+
+00:00:22.274 --> 00:00:25.576
+seven oh eight helps us check the next account.
+
+00:00:26.030 --> 00:00:31.049
+Back in the journal, the approved release appears under What’s new. The same
+
+00:00:31.049 --> 00:00:33.625
+update was hidden while it was a draft.
+
+00:00:34.080 --> 00:00:39.405
+Amber starts another request. She leaves it unfinished so we can check what
+
+00:00:39.405 --> 00:00:42.600
+happens after a reload and an account change.
+
+00:00:43.059 --> 00:00:48.782
+After a reload, Amber opens the form again. Her unfinished text is still
+
+00:00:48.782 --> 00:00:49.179
+here.
+
+00:00:49.631 --> 00:00:55.483
+Signing out ends the journal session. We now switch to Reed, the second test
+
+00:00:55.483 --> 00:00:56.176
+customer.
+
+00:00:56.633 --> 00:01:02.808
+Reed can see the public idea. His feedback form is empty. Amber’s private
+
+00:01:02.808 --> 00:01:04.923
+draft did not follow him.
+
+00:01:05.376 --> 00:01:11.321
+Reed’s inbox is empty too. The reply we saw in Amber’s account is absent.
+
+00:01:11.775 --> 00:01:17.030
+The standalone Tan Stack example also switches organizations. After a
+
+00:01:17.030 --> 00:01:21.295
+reload, the server confirms that Beta is still selected.
+
+00:01:21.749 --> 00:01:26.929
+The same check passes in Svelte Kit. The signed account stays in Beta, and
+
+00:01:26.929 --> 00:01:29.869
+the Updates button opens the release feed.
