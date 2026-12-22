@@ -1,5 +1,0 @@
-[00:00:00.794 - 00:00:14.114] (developer-center-overview) Here is the new Albus Developer Center running against the live local API and PostgreSQL. It unifies workspace, product, and environment context with quickstart paths and installation status.
-[00:00:14.593 - 00:00:26.743] (environments-isolation) Switching to the Environments tab shows isolated development, staging, preview, and production configuration with explicit delivery safeguards and allowlisted promotion previews.
-[00:00:27.226 - 00:00:37.501] (no-code-launch) On the Share page, teams can launch immediately with no code using the live hosted portal, language selector, destination cards, and QR sharing.
-[00:00:37.970 - 00:00:51.095] (api-playground) Next, the synthetic API Playground runs real OpenAPI operations against isolated sandbox boards and a controlled webhook sink, keeping live customer data untouched.
-[00:00:51.557 - 00:01:06.032] (walkthrough-closed-loop) Finally, the guided feedback-to-release walkthrough demonstrates the full customer-to-operator loop in isolation: submitting feedback, linking a task, drafting a private release, and approving it with zero live customer sends.
