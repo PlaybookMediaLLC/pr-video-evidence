@@ -1,0 +1,51 @@
+WEBVTT
+
+00:00:00.689 --> 00:00:12.622
+In GitHub Actions run 46143307345, the iOS release job failed with
+exit code 74 when Xcode timed out downloading the CTranscribe binary
+
+00:00:12.622 --> 00:00:24.113
+framework from GitHub Releases. Here is the live verification
+console for our fix on branch fix ci spm resolve retry cache, pinned
+
+00:00:24.113 --> 00:00:25.969
+to this exact commit.
+
+00:00:26.475 --> 00:00:35.374
+All four local verification suites passed with zero failures, while
+the native iOS Simulator xcodebuild command is transparently
+
+00:00:35.374 --> 00:00:41.771
+recorded as host skipped on this Linux machine and verified on
+GitHub Actions macOS runners.
+
+00:00:42.297 --> 00:00:51.565
+Row one runs the exact release workflow test command, verifying
+twenty one unit tests across release signing and our new resolve spm
+
+00:00:51.565 --> 00:01:00.692
+script. It proves transient exit 74 timeouts retry with clamped
+exponential backoff, corrupted caches reset cleanly after a failed
+
+00:01:00.692 --> 00:01:08.836
+retry, unsafe delete paths are blocked, and build.sh forwards the
+shared package directory safely on macOS Bash 3.2.
+
+00:01:09.316 --> 00:01:18.353
+Rows two through four confirm all thirty six repository Python
+tests, valid YAML across every workflow file, clean shell syntax,
+
+00:01:18.353 --> 00:01:27.390
+and a clean Go vet and build for the desktop benchmark harness,
+which now also reuses the cached SwiftPM directory with isolated
+
+00:01:27.390 --> 00:01:28.943
+merge-base resolution.
+
+00:01:29.974 --> 00:01:39.670
+Finally, requesting an unknown route returns a clean HTTP 404
+response with no unhandled errors. Four independent reviewers
+
+00:01:39.670 --> 00:01:48.342
+approved this exact commit after we resolved every macOS Bash 3.2,
+path-safety, and benchmark caching finding.

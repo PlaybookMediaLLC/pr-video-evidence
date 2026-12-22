@@ -1,0 +1,26 @@
+WEBVTT
+
+00:00:01.377 --> 00:00:10.302
+On the home page, the unused Inter italic font family has been
+removed, and the main Inter Latin variable font is preloaded in the
+
+00:00:10.302 --> 00:00:14.902
+document head so text renders cleanly without extra font downloads.
+
+00:00:15.511 --> 00:00:27.995
+Opening the download modal shows the resized 108 pixel WebP app
+icon, down from a 56 kilobyte 1024 pixel PNG, while apple-touch-icon
+
+00:00:27.995 --> 00:00:33.196
+is now sized to the exact 180 by 180 iOS specification.
+
+00:00:34.682 --> 00:00:44.520
+Subpages like the Creator Guide no longer download the home-only
+demos stylesheet. A new route test suite also checks the compare 301
+
+00:00:44.520 --> 00:00:54.135
+handler, sitemap, llms dot text, every navigation hash link, and
+rendered DOM copy. All thirty-seven Vitest tests and fifty Python
+
+00:00:54.135 --> 00:00:54.949
+tests pass.

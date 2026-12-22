@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.031 --> 00:00:05.766
+First, we start the production Kaneo API build and verify all 247 immutable
+
+00:00:05.766 --> 00:00:10.889
+contract lock cases at concurrency sixteen, covering primary users,
+
+00:00:10.889 --> 00:00:16.394
+restricted project members, unauthenticated callers, and invalid inputs.
+
+00:00:16.394 --> 00:00:22.205
+Every status code, header, and response body matches the pre-change snapshot
+
+00:00:22.205 --> 00:00:23.276
+byte for byte.
+
+00:00:23.736 --> 00:00:29.070
+Across two full fixed-arrival-rate k6 runs against realistic multi-tenant
+
+00:00:29.070 --> 00:00:34.404
+data, every hot endpoint improved by fifty-one to seventy-five percent at
+
+00:00:34.404 --> 00:00:39.738
+p99. Board tasks dropped from fifty milliseconds to eighteen, task detail
+
+00:00:39.738 --> 00:00:45.218
+from sixteen to five point four, and the sixty requests per second combined
+
+00:00:45.218 --> 00:00:50.479
+mix dropped fifty-two percent to seventeen point eight milliseconds with
+
+00:00:50.479 --> 00:00:51.356
+zero errors.
+
+00:00:51.837 --> 00:00:57.219
+Next, we prove the pull request regression gate works in both directions. It
+
+00:00:57.219 --> 00:01:02.459
+passes all nine metrics on our final production run, and immediately fails
+
+00:01:02.459 --> 00:01:06.707
+with exit code one when given the pre-optimization baseline.
+
+00:01:07.174 --> 00:01:12.014
+Finally, static and migration guardrails pass across all twenty-eight
+
+00:01:12.014 --> 00:01:16.574
+modified files with zero new violations and eight legacy baseline
+
+00:01:16.574 --> 00:01:18.749
+improvements, ready for review.

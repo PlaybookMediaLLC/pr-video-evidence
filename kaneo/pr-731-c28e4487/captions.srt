@@ -1,0 +1,75 @@
+1
+00:00:00,335 --> 00:00:05,495
+Starting in the redesigned Developer Center: the dense metadata box is now a
+
+2
+00:00:05,495 --> 00:00:10,383
+calm single-row workspace, product, and environment bar with collapsible
+
+3
+00:00:10,383 --> 00:00:13,710
+connection details and balanced quickstart cards.
+
+4
+00:00:14,170 --> 00:00:19,449
+In Integration Environments, environment selection, delivery status, and
+
+5
+00:00:19,449 --> 00:00:24,581
+promotion preview are consolidated into one clean toolbar above native
+
+6
+00:00:24,581 --> 00:00:26,120
+SettingsRow controls.
+
+7
+00:00:26,579 --> 00:00:31,456
+On the Share page, the cramped tile grid is replaced by a structured
+
+8
+00:00:31,456 --> 00:00:36,692
+destination list with single-line titles, full monospace URLs, and inline
+
+9
+00:00:36,692 --> 00:00:38,629
+copy, open, and QR actions.
+
+10
+00:00:39,087 --> 00:00:44,496
+The API Playground now opens with a slim isolated-mode strip, collapsible
+
+11
+00:00:44,496 --> 00:00:50,127
+fixture inspector, and full-width selectors. Executing a synthetic operation
+
+12
+00:00:50,127 --> 00:00:55,610
+populates the redacted response panel cleanly, and Event Explorer displays
+
+13
+00:00:55,610 --> 00:00:57,832
+unclipped environment filters.
+
+14
+00:00:58,290 --> 00:01:03,232
+In the Interactive Sandbox, the top chrome is unified into one bar above a
+
+15
+00:01:03,232 --> 00:01:08,308
+compact five-step stepper and visually distinct customer and operator panes,
+
+16
+00:01:08,308 --> 00:01:12,515
+guiding the full feedback-to-release loop with zero live sends.
+
+17
+00:01:12,979 --> 00:01:18,057
+Finally, Data and Import launches the refined Guided Migration Assistant
+
+18
+00:01:18,057 --> 00:01:23,135
+with a linear wizard, flattened source coverage matrix, and zero page or
+
+19
+00:01:23,135 --> 00:01:25,604
+server errors across every surface.

@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:00.743 --> 00:00:10.975
+Previously, Dante's macOS settings lived inside a cramped 600 by 520
+modal sheet with wrapped tab labels. We rebuilt Settings as a full-
+
+00:00:10.975 --> 00:00:20.756
+workspace two-pane studio view with a collapsible categorized
+sidebar, live search, and centered grouped cards, shown here in real
+
+00:00:20.756 --> 00:00:24.743
+macOS 26 Light and Dark renders from commit 458bc9cd.
+
+00:00:25.247 --> 00:00:34.626
+Navigating to Appearance shows the visual System, Light, and Dark
+miniature window thumbnails, selectable typography cards, and color
+
+00:00:34.626 --> 00:00:43.793
+swatches with contrast-checked checkmarks and hex codes. We also
+upgraded tertiary label contrast in DanteTheme to meet WCAG AA in
+
+00:00:43.793 --> 00:00:44.639
+both themes.
+
+00:00:45.142 --> 00:00:54.259
+Zooming in on the bottom-left footer and Teleprompter controls
+highlights a key macOS 26 fix. Replacing SwiftUI Menu with a pure
+
+00:00:54.259 --> 00:01:03.733
+SwiftUI button and popover stops NSPopUpButton from inflating the
+Dante AppIcon to 100 points, preserves bordered dropdown pills, and
+
+00:01:03.733 --> 00:01:06.582
+pairs with our cobalt-blue switch style.
+
+00:01:07.085 --> 00:01:16.699
+Switching to the Studio overview shows Guidance, OBS Studio, LAN
+Remote and Director QR codes, and the About and Reset page. Network
+
+00:01:16.699 --> 00:01:26.094
+ports use draft validation with HTTP and WebSocket collision
+detection, sensitive PIN copies mark pasteboard items concealed, and
+
+00:01:26.094 --> 00:01:29.080
+Danger Zone cleanly resets user defaults.
+
+00:01:29.624 --> 00:01:40.066
+Opening Tests and Reviews confirms our verification status. All 44
+macOS unit tests passed on GitHub Actions macOS 26, including 10 new
+
+00:01:40.066 --> 00:01:49.967
+SettingsModernizationTests. Twenty-three Python verification tests
+passed on this Linux host, and all four independent reviewers
+
+00:01:49.967 --> 00:01:54.221
+approved commit 458bc9cd with zero unresolved blockers.
+
+00:01:55.254 --> 00:02:06.536
+Finally, requesting an unknown route returns a clean HTTP 404
+response. As noted in the manifest, native Xcode compilation ran on
+
+00:02:06.536 --> 00:02:16.331
+GitHub Actions macOS 26 rather than this Linux host, completing all
+six verification checks for commit 458bc9cd.

@@ -1,0 +1,35 @@
+WEBVTT
+
+00:00:02.177 --> 00:00:12.086
+The hero section now displays real macOS captures of Dante for
+Creators instead of a simulated HTML window. The default view shows
+
+00:00:12.086 --> 00:00:21.462
+the live teleprompter snapped directly beneath the MacBook notch,
+served as 1x and 2x WebP images with high fetch priority.
+
+00:00:22.022 --> 00:00:31.094
+Clicking Script Editor switches to the real macOS workspace capture.
+Across the showcase, presets, and trust tabs, inactive panels now
+
+00:00:31.094 --> 00:00:37.254
+stay in the DOM with the hidden attribute so every aria-controls
+reference always resolves.
+
+00:00:37.781 --> 00:00:48.490
+Clicking Dark preview swaps in the real macOS Dark Mode capture
+immediately on the first click, using responsive 720 and 1180 pixel
+
+00:00:48.490 --> 00:00:49.962
+width descriptors.
+
+00:00:51.240 --> 00:01:01.307
+Every subpage now emits BreadcrumbList structured data alongside the
+new 1200 by 630 real-screenshot Open Graph image, the main landmark
+
+00:01:01.307 --> 00:01:11.226
+accepts skip-link focus, and the footer Platforms popover closes on
+Escape or outside clicks. All thirty Vitest tests and fifty Python
+
+00:01:11.226 --> 00:01:12.040
+tests pass.

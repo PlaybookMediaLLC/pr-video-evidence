@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.800 --> 00:00:12.375
+Previously, SUPublicEDKey in Textream Info.plist was empty while
+Sparkle Ed25519 signing keys awaited provisioning. We generated an
+
+00:00:12.375 --> 00:00:24.304
+RFC 8032 Ed25519 keypair in memory, uploaded SPARKLE_ED_PRIVATE_KEY
+to GitHub Actions secrets, and committed the matching public key so
+
+00:00:24.304 --> 00:00:27.573
+check-key-config now reports enabled.
+
+00:00:28.800 --> 00:00:38.920
+The verification table confirms all appcast generator, Mac App Store
+Info.plist isolation, and Developer ID inside-out signing tests pass
+
+00:00:38.920 --> 00:00:44.608
+with the provisioned key, while macOS Xcode unit tests run on GitHub
+Actions.
+
+00:00:45.300 --> 00:00:56.023
+Finally, requesting an unknown route confirms HTTP 404 handling.
+Once merged, release CI will sign Dante.dmg with Sparkle, verify the
+
+00:00:56.023 --> 00:01:02.473
+signature with Apple CryptoKit against this public key, and publish
+appcast.xml.
