@@ -1,5 +1,0 @@
-[00:00:00.447 - 00:00:07.167] (home) Here is a newly shared feedback board. A visitor can browse feature requests without signing in.
-[00:00:07.626 - 00:00:14.676] (open) One click on Submit feedback now puts the cursor in the title field and reveals the sign in prompt.
-[00:00:15.128 - 00:00:22.048] (reopen) Leaving an empty form collapses it. Returning to the same link and pressing Enter opens it again.
-[00:00:22.502 - 00:00:29.422] (preserve) The visitor starts a request for offline maps. Clicking the link again keeps the text they already wrote.
-[00:00:29.877 - 00:00:36.847] (gate) Posting still requires sign in. The link takes the visitor back to this board after authentication.
